@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>26A Study Hub</title>
+    <title>27A Study Hub</title>
     <style>
         :root {
             --primary-color: #1e3a5f;
@@ -1188,7 +1188,7 @@
     <!-- Main Navigation -->
     <nav class="main-nav">
         <div class="nav-container">
-            <div class="nav-brand">📚 26A Study Hub</div>
+            <div class="nav-brand">📚 27A Study Hub</div>
             <div class="nav-tabs">
                 <button class="nav-tab active" onclick="showPage('roster')">👥 Roster</button>
                 <button class="nav-tab" onclick="showPage('mqf')">📝 MQF</button>
@@ -1218,6 +1218,7 @@
                         <option value="FTE">FTE</option>
                         <option value="RPA">RPA</option>
                         <option value="CSO">CSO</option>
+                        <option value="ABM">ABM</option>
                     </select>
                 </div>
                 <div class="filter-group">
@@ -1394,30 +1395,28 @@
         // STUDENT ROSTER DATA
         // ============================================
         const studentData = [
-            { name: "Clements, Jonathan", position: "PILOT", group: "C-12", t38cb: "Pilot", t38bf: "Pilot", f16cb: "NRA", f16bf: "Pilot", c12cb: "Pilot", c12bf: "Pilot" },
-            { name: "Oshea, Patrick", position: "PILOT", group: "C-12", t38cb: "Pilot", t38bf: "Pilot", f16cb: "NRA", f16bf: "Pilot", c12cb: "Pilot", c12bf: "Pilot" },
-            { name: "Bertke, Fisher", position: "PILOT", group: "F-16", t38cb: "Pilot", t38bf: "Pilot", f16cb: "Pilot", f16bf: "Pilot", c12cb: "NRA", c12bf: "Pilot" },
-            { name: "Bradley, Joshua", position: "PILOT", group: "F-16", t38cb: "Pilot", t38bf: "Pilot", f16cb: "Pilot", f16bf: "Pilot", c12cb: "NRA", c12bf: "Pilot" },
-            { name: "Dobbs, Dillon", position: "FTE", group: "C-12", t38cb: "NRA", t38bf: "NRA", f16cb: "NRA", f16bf: "NRA", c12cb: "NRA", c12bf: null },
-            { name: "Orfitelli, Nicholas", position: "FTE", group: "C-12", t38cb: "NRA", t38bf: "NRA", f16cb: "NRA", f16bf: "NRA", c12cb: "NRA", c12bf: null },
-            { name: "Rogers, Hannes", position: "FTE", group: "C-12", t38cb: "NRA", t38bf: "NRA", f16cb: "NRA", f16bf: "NRA", c12cb: "NRA", c12bf: null },
-            { name: "Novack, Ryan", position: "FTE", group: "C-12", t38cb: "NRA", t38bf: "NRA", f16cb: "NRA", f16bf: "NRA", c12cb: "NRA", c12bf: null },
-            { name: "Umland, Maximilian", position: "PILOT", group: "T-38", t38cb: "Pilot", t38bf: "Pilot", f16cb: "NRA", f16bf: "Pilot", c12cb: "NRA", c12bf: "Pilot" },
-            { name: "Leaf, Alexander", position: "PILOT", group: "T-38", t38cb: "Pilot", t38bf: "Pilot", f16cb: "NRA", f16bf: "Pilot", c12cb: "NRA", c12bf: "Pilot" },
-            { name: "Nyang, Bing Ru", position: "PILOT", group: "T-38", t38cb: "Pilot", t38bf: "Pilot", f16cb: "NRA", f16bf: "Pilot", c12cb: "NRA", c12bf: "Pilot" },
-            { name: "Ghesquière, Laurent", position: "PILOT", group: "T-38", t38cb: "Pilot", t38bf: "Pilot", f16cb: "NRA", f16bf: "Pilot", c12cb: "NRA", c12bf: "Pilot" },
-            { name: "Martinez, Paulo", position: "FTE", group: "T-38", t38cb: "NRA", t38bf: "NRA", f16cb: "NRA", f16bf: "NRA", c12cb: "NRA", c12bf: null },
-            { name: "Pessolano, Caitlin", position: "FTE", group: "T-38", t38cb: "NRA", t38bf: "NRA", f16cb: "NRA", f16bf: "NRA", c12cb: "NRA", c12bf: null },
-            { name: "Oren, Evan", position: "FTE", group: "T-38", t38cb: "NRA", t38bf: "NRA", f16cb: "NRA", f16bf: "NRA", c12cb: "NRA", c12bf: null },
-            { name: "Olson, Carter", position: "PILOT", group: "F-16", t38cb: "Pilot", t38bf: "Pilot", f16cb: "Pilot", f16bf: "Pilot", c12cb: "NRA", c12bf: "Pilot" },
-            { name: "Graham, John", position: "PILOT", group: "C-12", t38cb: "Pilot", t38bf: "Pilot", f16cb: "NRA", f16bf: "Pilot", c12cb: "Pilot", c12bf: "Pilot" },
-            { name: "Root, Siddharth", position: "PILOT", group: "C-12", t38cb: "Pilot", t38bf: "Pilot", f16cb: "NRA", f16bf: "Pilot", c12cb: "Pilot", c12bf: "Pilot" },
-            { name: "Morrison, James", position: "FTE", group: "F-16", t38cb: "NRA", t38bf: "NRA", f16cb: "NRA", f16bf: "NRA", c12cb: "NRA", c12bf: null },
-            { name: "Peterson, Richard", position: "FTE", group: "F-16", t38cb: "NRA", t38bf: "NRA", f16cb: "NRA", f16bf: "NRA", c12cb: "NRA", c12bf: null },
-            { name: "Knoerr, Stefan", position: "FTE", group: "F-16", t38cb: "NRA", t38bf: "NRA", f16cb: "NRA", f16bf: "NRA", c12cb: "NRA", c12bf: null },
-            { name: "Pope, Daniel", position: "RPA", group: "LJ-25", t38cb: "Pilot", t38bf: "NRA", f16cb: "NRA", f16bf: "NRA", c12cb: "NRA", c12bf: "Pilot" },
-            { name: "Sternat, Noah", position: "RPA", group: "LJ-25", t38cb: "Pilot", t38bf: "NRA", f16cb: "NRA", f16bf: "NRA", c12cb: "NRA", c12bf: "Pilot" },
-            { name: "Ryan, James", position: "CSO", group: "LJ-25", t38cb: "Pilot", t38bf: "NRA", f16cb: "NRA", f16bf: "NRA", c12cb: "NRA", c12bf: "Pilot" }
+            { name: "Mulvanny, Devin", position: "PILOT", group: "C-12", t38cb: "Pilot", t38bf: "Pilot", f16cb: "NRA", f16bf: "Pilot", c12cb: "Pilot", c12bf: "Pilot" },
+            { name: "Schoettelkotte, Joshua", position: "PILOT", group: "C-12", t38cb: "Pilot", t38bf: "Pilot", f16cb: "NRA", f16bf: "Pilot", c12cb: "Pilot", c12bf: "Pilot" },
+            { name: "Trader, Charles", position: "PILOT", group: "C-12", t38cb: "Pilot", t38bf: "Pilot", f16cb: "NRA", f16bf: "Pilot", c12cb: "Pilot", c12bf: "Pilot" },
+            { name: "Wagner, David", position: "PILOT", group: "C-12", t38cb: "Pilot", t38bf: "Pilot", f16cb: "NRA", f16bf: "Pilot", c12cb: "Pilot", c12bf: "Pilot" },
+            { name: "Bych, Camille", position: "FTE", group: "C-12", t38cb: "NRA", t38bf: "NRA", f16cb: "NRA", f16bf: "NRA", c12cb: "NRA", c12bf: null },
+            { name: "Meyer, Brianna", position: "FTE", group: "C-12", t38cb: "NRA", t38bf: "NRA", f16cb: "NRA", f16bf: "NRA", c12cb: "NRA", c12bf: null },
+            { name: "Vasko, Paul", position: "FTE", group: "C-12", t38cb: "NRA", t38bf: "NRA", f16cb: "NRA", f16bf: "NRA", c12cb: "NRA", c12bf: null },
+            { name: "Stankie, Charles", position: "PILOT", group: "F-16", t38cb: "Pilot", t38bf: "Pilot", f16cb: "Pilot", f16bf: "Pilot", c12cb: "NRA", c12bf: "Pilot" },
+            { name: "Williams, Zachary", position: "PILOT", group: "F-16", t38cb: "Pilot", t38bf: "Pilot", f16cb: "Pilot", f16bf: "Pilot", c12cb: "NRA", c12bf: "Pilot" },
+            { name: "Gachowski, Michael", position: "PILOT", group: "F-16", t38cb: "Pilot", t38bf: "Pilot", f16cb: "Pilot", f16bf: "Pilot", c12cb: "NRA", c12bf: "Pilot" },
+            { name: "Block, Ryan", position: "FTE", group: "F-16", t38cb: "NRA", t38bf: "NRA", f16cb: "NRA", f16bf: "NRA", c12cb: "NRA", c12bf: null },
+            { name: "Higginbotham, Erica", position: "FTE", group: "F-16", t38cb: "NRA", t38bf: "NRA", f16cb: "NRA", f16bf: "NRA", c12cb: "NRA", c12bf: null },
+            { name: "Evenson, Andrew", position: "RPA", group: "LJ-25", t38cb: "Pilot", t38bf: "NRA", f16cb: "NRA", f16bf: "NRA", c12cb: "NRA", c12bf: "Pilot" },
+            { name: "Brennan, Colin", position: "CSO", group: "LJ-25", t38cb: "Pilot", t38bf: "NRA", f16cb: "NRA", f16bf: "NRA", c12cb: "NRA", c12bf: "Pilot" },
+            { name: "Ramasar, Cristian", position: "ABM", group: "LJ-25", t38cb: "Pilot", t38bf: "NRA", f16cb: "NRA", f16bf: "NRA", c12cb: "NRA", c12bf: "Pilot" },
+            { name: "Braun, Nathan", position: "CSO", group: "LJ-25", t38cb: "Pilot", t38bf: "NRA", f16cb: "NRA", f16bf: "NRA", c12cb: "NRA", c12bf: "Pilot" },
+            { name: "Devotie, Tanner", position: "PILOT", group: "T-38", t38cb: "Pilot", t38bf: "Pilot", f16cb: "NRA", f16bf: "Pilot", c12cb: "NRA", c12bf: "Pilot" },
+            { name: "Piety, Jeffrey", position: "PILOT", group: "T-38", t38cb: "Pilot", t38bf: "Pilot", f16cb: "NRA", f16bf: "Pilot", c12cb: "NRA", c12bf: "Pilot" },
+            { name: "Seiler, Ryszard", position: "PILOT", group: "T-38", t38cb: "Pilot", t38bf: "Pilot", f16cb: "NRA", f16bf: "Pilot", c12cb: "NRA", c12bf: "Pilot" },
+            { name: "McCormack, Paul", position: "FTE", group: "T-38", t38cb: "NRA", t38bf: "NRA", f16cb: "NRA", f16bf: "NRA", c12cb: "NRA", c12bf: null },
+            { name: "Oswald, Michael", position: "FTE", group: "T-38", t38cb: "NRA", t38bf: "NRA", f16cb: "NRA", f16bf: "NRA", c12cb: "NRA", c12bf: null },
+            { name: "Rawson, Payton", position: "FTE", group: "T-38", t38cb: "NRA", t38bf: "NRA", f16cb: "NRA", f16bf: "NRA", c12cb: "NRA", c12bf: null }
         ];
 
         // ============================================
